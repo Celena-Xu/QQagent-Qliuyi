@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orange Cat Desktop Pixel Pet</title>
+    <style>
+      :root {
+        color: #2f241c;
+        background:
+          linear-gradient(90deg, rgba(255, 255, 255, 0.36) 1px, transparent 1px),
+          linear-gradient(rgba(255, 255, 255, 0.36) 1px, transparent 1px),
+          linear-gradient(180deg, #9bd4ff 0%, #d8f3ff 54%, #fef0c7 100%);
+        background-size:
+          32px 32px,
+          32px 32px,
+          auto;
+        font-family:
+          "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        overflow: hidden;
+      }
+
+      .desktop {
+        height: 100vh;
+        position: relative;
+        width: 100vw;
+      }
+
+      .window {
+        background: rgba(255, 255, 255, 0.72);
+        border: 2px solid rgba(74, 44, 26, 0.16);
+        border-radius: 8px;
+        box-shadow: 0 18px 40px rgba(74, 44, 26, 0.16);
+        height: clamp(140px, 23vw, 220px);
+        left: 9vw;
+        position: absolute;
+        top: 12vh;
+        width: clamp(190px, 28vw, 330px);
+      }
+
+      .window::before {
+        background: #f9d28a;
+        border-bottom: 2px solid rgba(74, 44, 26, 0.12);
+        border-radius: 6px 6px 0 0;
+        content: "";
+        height: 20px;
+        left: 0;
+        position: absolute;
+        right: 0;
+        top: 0;
+      }
+
+      .dock {
+        background: rgba(255, 255, 255, 0.62);
+        border: 2px solid rgba(74, 44, 26, 0.12);
+        border-radius: 8px 8px 0 0;
+        bottom: 0;
+        box-shadow: 0 -12px 30px rgba(74, 44, 26, 0.12);
+        height: 82px;
+        left: 50%;
+        position: absolute;
+        transform: translateX(-50%);
+        width: min(560px, calc(100vw - 36px));
+      }
+
+      .pet {
+        animation: walk 9s steps(12, end) infinite;
+        bottom: 54px;
+        cursor: grab;
+        height: clamp(112px, 18vw, 172px);
+        image-rendering: pixelated;
+        left: 55vw;
+        position: absolute;
+        transform: translateX(-50%);
+        user-select: none;
+        width: clamp(112px, 18vw, 172px);
+      }
+
+      .pet:active {
+        cursor: grabbing;
+      }
+
+      .nameplate {
+        align-items: center;
+        background: #fff7d6;
+        border: 2px solid rgba(74, 44, 26, 0.22);
+        border-radius: 6px;
+        bottom: 214px;
+        color: #6b3a1f;
+        display: flex;
+        font-size: 14px;
+        font-weight: 700;
+        gap: 8px;
+        left: 55vw;
+        letter-spacing: 0;
+        line-height: 1;
+        padding: 8px 10px;
+        position: absolute;
+        transform: translateX(-50%);
+        white-space: nowrap;
+      }
+
+      .nameplate::before {
+        background: #f97316;
+        box-shadow:
+          7px 0 #fb923c,
+          14px 0 #c2410c;
+        content: "";
+        height: 7px;
+        width: 7px;
+      }
+
+      @keyframes walk {
+        0%,
+        100% {
+          translate: 0 0;
+        }
+
+        24% {
+          translate: -18vw 0;
+        }
+
+        50% {
+          translate: -18vw -12px;
+        }
+
+        76% {
+          translate: 14vw 0;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .window {
+          left: 8vw;
+          top: 9vh;
+        }
+
+        .dock {
+          height: 70px;
+        }
+
+        .nameplate {
+          bottom: 178px;
+          font-size: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="desktop" aria-label="Desktop pixel pet preview">
+      <div class="window" aria-hidden="true"></div>
+      <img
+        class="pet"
+        src="./orange-cat-desktop-pet.svg"
+        alt="Orange cat desktop pixel pet"
+        draggable="false"
+      />
+      <div class="nameplate">Tangerine</div>
+      <div class="dock" aria-hidden="true"></div>
+    </main>
+    <script>
+      const pet = document.querySelector(".pet");
+      const nameplate = document.querySelector(".nameplate");
+      let dragging = false;
+      let pointerOffset = { x: 0, y: 0 };
+
+      function placeCompanion(x, y) {
+        const rect = pet.getBoundingClientRect();
+        const nextLeft = Math.min(Math.max(x, rect.width / 2), window.innerWidth - rect.width / 2);
+        const nextBottom = Math.min(
+          Math.max(window.innerHeight - y - rect.height + pointerOffset.y, 28),
+          window.innerHeight - rect.height - 18,
+        );
+
+        pet.style.animation = "none";
+        pet.style.left = `${nextLeft}px`;
+        pet.style.bottom = `${nextBottom}px`;
+        nameplate.style.left = `${nextLeft}px`;
+        nameplate.style.bottom = `${nextBottom + rect.height + 8}px`;
+      }
+
+      pet.addEventListener("pointerdown", (event) => {
+        dragging = true;
+        const rect = pet.getBoundingClientRect();
+        pointerOffset = {
+          x: event.clientX - rect.left,
+          y: event.clientY - rect.top,
+        };
+        pet.setPointerCapture(event.pointerId);
+      });
+
+      pet.addEventListener("pointermove", (event) => {
+        if (!dragging) return;
+        placeCompanion(event.clientX - pointerOffset.x + pet.offsetWidth / 2, event.clientY);
+      });
+
+      pet.addEventListener("pointerup", () => {
+        dragging = false;
+      });
+    </script>
+  </body>
+</html>

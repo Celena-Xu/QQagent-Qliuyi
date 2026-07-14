@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 168" role="img" aria-labelledby="title desc">
+  <title id="title">Orange Cat Desktop Pixel Pet</title>
+  <desc id="desc">A tiny animated orange pixel cat with blinking eyes and a swishing tail.</desc>
+  <style>
+    svg {
+      image-rendering: pixelated;
+    }
+
+    rect {
+      shape-rendering: crispEdges;
+    }
+
+    #shadow {
+      animation: shadow-pulse 1.8s steps(2, end) infinite;
+      transform-origin: 84px 143px;
+    }
+
+    #cat {
+      animation: pet-bob 1.8s steps(2, end) infinite;
+      transform-origin: 84px 132px;
+    }
+
+    #tail {
+      animation: tail-swish 1.2s steps(3, end) infinite;
+      transform-box: fill-box;
+      transform-origin: 80% 70%;
+    }
+
+    #left-ear,
+    #right-ear {
+      animation: ear-twitch 5s steps(2, end) infinite;
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+    }
+
+    #right-ear {
+      animation-delay: 0.2s;
+    }
+
+    #eyes-open {
+      animation: blink-open 5s steps(1, end) infinite;
+    }
+
+    #eyes-closed {
+      animation: blink-closed 5s steps(1, end) infinite;
+      opacity: 0;
+    }
+
+    @keyframes pet-bob {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-7px);
+      }
+    }
+
+    @keyframes shadow-pulse {
+      0%,
+      100% {
+        opacity: 0.22;
+        transform: scaleX(1);
+      }
+
+      50% {
+        opacity: 0.16;
+        transform: scaleX(0.86);
+      }
+    }
+
+    @keyframes tail-swish {
+      0%,
+      100% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(-7deg) translateX(-3px);
+      }
+    }
+
+    @keyframes ear-twitch {
+      0%,
+      84%,
+      100% {
+        transform: translateY(0);
+      }
+
+      88%,
+      92% {
+        transform: translateY(7px);
+      }
+    }
+
+    @keyframes blink-open {
+      0%,
+      90%,
+      100% {
+        opacity: 1;
+      }
+
+      92%,
+      95% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes blink-closed {
+      0%,
+      90%,
+      100% {
+        opacity: 0;
+      }
+
+      92%,
+      95% {
+        opacity: 1;
+      }
+    }
+  </style>
+
+  <g id="shadow">
+    <rect x="42" y="140" width="84" height="7" fill="#000" opacity="0.18"/>
+    <rect x="56" y="147" width="56" height="7" fill="#000" opacity="0.12"/>
+  </g>
+
+  <g id="cat">
+    <g id="tail">
+      <rect x="28" y="84" width="21" height="7" fill="#4a2c1a"/>
+      <rect x="21" y="91" width="14" height="7" fill="#4a2c1a"/>
+      <rect x="14" y="98" width="14" height="14" fill="#4a2c1a"/>
+      <rect x="21" y="112" width="14" height="7" fill="#4a2c1a"/>
+      <rect x="35" y="119" width="21" height="7" fill="#4a2c1a"/>
+      <rect x="49" y="112" width="14" height="7" fill="#4a2c1a"/>
+      <rect x="56" y="98" width="14" height="14" fill="#4a2c1a"/>
+      <rect x="49" y="91" width="14" height="7" fill="#4a2c1a"/>
+
+      <rect x="28" y="91" width="21" height="7" fill="#f97316"/>
+      <rect x="21" y="98" width="14" height="14" fill="#fb923c"/>
+      <rect x="35" y="112" width="14" height="7" fill="#f97316"/>
+      <rect x="49" y="98" width="14" height="14" fill="#f97316"/>
+      <rect x="35" y="91" width="7" height="7" fill="#c2410c"/>
+      <rect x="21" y="105" width="7" height="7" fill="#c2410c"/>
+      <rect x="49" y="105" width="7" height="7" fill="#c2410c"/>
+    </g>
+
+    <g id="body">
+      <rect x="56" y="84" width="56" height="7" fill="#4a2c1a"/>
+      <rect x="49" y="91" width="70" height="7" fill="#4a2c1a"/>
+      <rect x="42" y="98" width="84" height="28" fill="#4a2c1a"/>
+      <rect x="49" y="126" width="70" height="7" fill="#4a2c1a"/>
+      <rect x="56" y="133" width="56" height="7" fill="#4a2c1a"/>
+
+      <rect x="56" y="91" width="56" height="7" fill="#f97316"/>
+      <rect x="49" y="98" width="70" height="28" fill="#f97316"/>
+      <rect x="56" y="126" width="56" height="7" fill="#fb923c"/>
+      <rect x="70" y="105" width="28" height="28" fill="#ffe0b2"/>
+      <rect x="63" y="98" width="7" height="7" fill="#fb923c"/>
+      <rect x="98" y="98" width="7" height="7" fill="#fb923c"/>
+      <rect x="56" y="105" width="7" height="7" fill="#c2410c"/>
+      <rect x="105" y="105" width="7" height="7" fill="#c2410c"/>
+      <rect x="63" y="119" width="7" height="7" fill="#c2410c"/>
+      <rect x="98" y="119" width="7" height="7" fill="#c2410c"/>
+
+      <rect x="49" y="133" width="21" height="7" fill="#4a2c1a"/>
+      <rect x="98" y="133" width="21" height="7" fill="#4a2c1a"/>
+      <rect x="56" y="133" width="14" height="7" fill="#fff1d6"/>
+      <rect x="98" y="133" width="14" height="7" fill="#fff1d6"/>
+    </g>
+
+    <g id="head">
+      <g id="left-ear">
+        <rect x="49" y="28" width="7" height="14" fill="#4a2c1a"/>
+        <rect x="56" y="21" width="14" height="14" fill="#4a2c1a"/>
+        <rect x="70" y="35" width="7" height="14" fill="#4a2c1a"/>
+        <rect x="56" y="35" width="14" height="14" fill="#f97316"/>
+        <rect x="56" y="28" width="7" height="7" fill="#fb923c"/>
+        <rect x="63" y="28" width="7" height="7" fill="#ffe0b2"/>
+      </g>
+
+      <g id="right-ear">
+        <rect x="112" y="28" width="7" height="14" fill="#4a2c1a"/>
+        <rect x="98" y="21" width="14" height="14" fill="#4a2c1a"/>
+        <rect x="91" y="35" width="7" height="14" fill="#4a2c1a"/>
+        <rect x="98" y="35" width="14" height="14" fill="#f97316"/>
+        <rect x="105" y="28" width="7" height="7" fill="#fb923c"/>
+        <rect x="98" y="28" width="7" height="7" fill="#ffe0b2"/>
+      </g>
+
+      <rect x="56" y="42" width="56" height="7" fill="#4a2c1a"/>
+      <rect x="49" y="49" width="70" height="7" fill="#4a2c1a"/>
+      <rect x="42" y="56" width="84" height="42" fill="#4a2c1a"/>
+      <rect x="49" y="98" width="70" height="7" fill="#4a2c1a"/>
+      <rect x="56" y="105" width="56" height="7" fill="#4a2c1a"/>
+
+      <rect x="56" y="49" width="56" height="7" fill="#f97316"/>
+      <rect x="49" y="56" width="70" height="42" fill="#f97316"/>
+      <rect x="56" y="98" width="56" height="7" fill="#fb923c"/>
+      <rect x="77" y="56" width="14" height="7" fill="#fb923c"/>
+      <rect x="63" y="56" width="7" height="14" fill="#c2410c"/>
+      <rect x="77" y="49" width="7" height="21" fill="#c2410c"/>
+      <rect x="98" y="56" width="7" height="14" fill="#c2410c"/>
+    </g>
+
+    <g id="face">
+      <g id="eyes-open">
+        <rect x="63" y="70" width="14" height="14" fill="#132018"/>
+        <rect x="91" y="70" width="14" height="14" fill="#132018"/>
+        <rect x="70" y="70" width="7" height="7" fill="#d9f99d"/>
+        <rect x="98" y="70" width="7" height="7" fill="#d9f99d"/>
+      </g>
+
+      <g id="eyes-closed">
+        <rect x="63" y="77" width="14" height="7" fill="#132018"/>
+        <rect x="91" y="77" width="14" height="7" fill="#132018"/>
+      </g>
+
+      <rect x="77" y="84" width="14" height="7" fill="#ffe0b2"/>
+      <rect x="70" y="91" width="28" height="14" fill="#ffe0b2"/>
+      <rect x="77" y="91" width="14" height="7" fill="#6b3a1f"/>
+      <rect x="84" y="98" width="7" height="7" fill="#6b3a1f"/>
+      <rect x="56" y="91" width="7" height="7" fill="#f9a8d4" opacity="0.85"/>
+      <rect x="105" y="91" width="7" height="7" fill="#f9a8d4" opacity="0.85"/>
+      <rect x="49" y="84" width="14" height="7" fill="#6b3a1f"/>
+      <rect x="105" y="84" width="14" height="7" fill="#6b3a1f"/>
+      <rect x="42" y="91" width="14" height="7" fill="#6b3a1f"/>
+      <rect x="112" y="91" width="14" height="7" fill="#6b3a1f"/>
+    </g>
+  </g>
+</svg>

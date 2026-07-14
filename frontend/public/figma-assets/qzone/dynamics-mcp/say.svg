@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="SayIcon">
+<path id="Vector" d="M19 3H5C2.79086 3 1 4.79086 1 7V15C1 17.2091 2.79086 19 5 19H19C21.2091 19 23 17.2091 23 15V7C23 4.79086 21.2091 3 19 3Z" stroke="var(--stroke-0, #0A0A0A)" stroke-width="1.8"/>
+<path id="Vector_2" d="M6 20L9 17H18" stroke="var(--stroke-0, #0A0A0A)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M8 12.5C8.82843 12.5 9.5 11.8284 9.5 11C9.5 10.1716 8.82843 9.5 8 9.5C7.17157 9.5 6.5 10.1716 6.5 11C6.5 11.8284 7.17157 12.5 8 12.5Z" fill="var(--fill-0, #0A0A0A)"/>
+<path id="Vector_4" d="M12 12.5C12.8284 12.5 13.5 11.8284 13.5 11C13.5 10.1716 12.8284 9.5 12 9.5C11.1716 9.5 10.5 10.1716 10.5 11C10.5 11.8284 11.1716 12.5 12 12.5Z" fill="var(--fill-0, #0A0A0A)"/>
+<path id="Vector_5" d="M16 12.5C16.8284 12.5 17.5 11.8284 17.5 11C17.5 10.1716 16.8284 9.5 16 9.5C15.1716 9.5 14.5 10.1716 14.5 11C14.5 11.8284 15.1716 12.5 16 12.5Z" fill="var(--fill-0, #0A0A0A)"/>
+</g>
+</svg>

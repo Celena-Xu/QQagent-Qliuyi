@@ -1,0 +1,5 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 43.2 43.2" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="21.6" cy="21.6" r="9.6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <circle cx="21.6" cy="21.6" r="14.4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5.4 5.4"/>
+  <path d="M21.6 15.3C21.6 18.9 18.9 21.6 15.3 21.6C18.9 21.6 21.6 24.3 21.6 27.9C21.6 24.3 24.3 21.6 27.9 21.6C24.3 21.6 21.6 18.9 21.6 15.3Z" fill="#fff"/>
+</svg>
