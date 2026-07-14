@@ -6,12 +6,19 @@
 
 Q留意是一个面向高密度社交消息场景的 AI 产品概念原型。它尝试从群聊与单聊中识别真正重要、与用户相关且具有时效性的信息，并通过摘要、定位、问答和轻量提醒帮助用户减少信息遗漏。
 
-- [在线体验（稳定版）](https://cheese-and-love.fun/qliuyi/stable/)
-- [GitHub Pages 体验](https://celena-xu.github.io/QQagent-Qliuyi/)
-- [在线播放演示视频](https://celena-xu.github.io/QQagent-Qliuyi/demo-video.html)
+- [当前正式版在线体验](https://cheese-and-love.fun/qliuyi/)
+- [Stable v1.0 在线体验](https://cheese-and-love.fun/qliuyi/stable/)
+- [GitHub Pages v2.0 体验](https://celena-xu.github.io/QQagent-Qliuyi/)
+- [在线播放 v1.0 演示视频](https://celena-xu.github.io/QQagent-Qliuyi/demo-video.html)
 - [产品概览](docs/product-overview.md)
 - [参赛说明文档 PDF](docs/q-liuyi-product-spec-zh-CN.pdf)
-- [高清演示视频与答辩 PPT](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v1.0)
+- [v1.0 原始演示视频](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v1.0)
+- [v2.0 答辩 PPT](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v2.0)
+
+## 版本
+
+- **v2.0 正式版**：当前 `main` 分支与 GitHub Pages 部署版本。
+- **v1.0 Stable 旧版**：保留在 [`stable/1.0`](https://github.com/Celena-Xu/QQagent-Qliuyi/tree/stable/1.0) 分支和 `v1.0` 标签中。
 
 ## 核心能力
 
@@ -70,7 +77,7 @@ npm run dev
 
 ## 作品材料
 
-仓库内包含适合 GitHub Pages 在线播放的 720p 演示视频，以及适合在线阅读的产品概览与参赛说明文档。原始高清视频和答辩 PPT 体积超过 GitHub 普通仓库的单文件限制，通过 [GitHub Release](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v1.0) 提供下载。
+仓库内包含适合 GitHub Pages 在线播放的 v1.0 历史演示视频，以及适合在线阅读的产品概览与参赛说明文档。原始 v1.0 高清视频通过 [v1.0 Release](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v1.0) 提供，答辩 PPT 通过 [v2.0 Release](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v2.0) 提供。
 
 参赛材料记录的是作品提交时的产品设想，其中涉及的模型、成本和隐私方案不构成对当前在线 Demo 或未来正式服务的承诺。
 
