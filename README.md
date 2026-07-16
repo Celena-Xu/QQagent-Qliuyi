@@ -1,33 +1,38 @@
 # Q留意
 
+> 你的专属QQ社交雷达
 > 留意新鲜，更留意你。
 
 ![Q留意产品界面](frontend/public/figma-assets/q-liuyi/cover-splash.png)
 
-Q留意是一个面向高密度社交消息场景的 AI 产品概念原型。它尝试从群聊与单聊中识别真正重要、与用户相关且具有时效性的信息，并通过摘要、定位、问答和轻量提醒帮助用户减少信息遗漏。
+Q留意是一个面向QQ内高密度社交消息场景的 AI 产品概念原型。
+聚焦做深“消息处理”一个场景完成私聊+群聊+动态闭环，瞄准QQ原住民最大的痛点，始终尊重你的隐私与选择，不干扰真实的聊天体验。
+在你离开期间，帮你留意真正关心的ta与新鲜事。
 
-- [当前正式版在线体验](https://cheese-and-love.fun/qliuyi/)
-- [Stable v1.0 在线体验](https://cheese-and-love.fun/qliuyi/stable/)
-- [GitHub Pages v2.0 体验](https://celena-xu.github.io/QQagent-Qliuyi/)
-- [在线播放 v1.0 演示视频](https://celena-xu.github.io/QQagent-Qliuyi/demo-video.html)
-- [产品概览](docs/product-overview.md)
-- [参赛说明文档 PDF](docs/q-liuyi-product-spec-zh-CN.pdf)
-- [v1.0 原始演示视频](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v1.0)
-- [v2.0 答辩 PPT](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v2.0)
+- [Demo在线体验](https://celena-xu.github.io/QQagent-Qliuyi/)
+- [Demo演示视频在线播放](https://celena-xu.github.io/QQagent-Qliuyi/demo-video.html)
+- [产品说明文档](docs/q-liuyi-product-spec-zh-CN.pdf)
+- [路演PPT](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v2.0)
 
-## 版本
-
-- **v2.0 正式版**：当前 `main` 分支与 GitHub Pages 部署版本。
-- **v1.0 Stable 旧版**：保留在 [`stable/1.0`](https://github.com/Celena-Xu/QQagent-Qliuyi/tree/stable/1.0) 分支和 `v1.0` 标签中。
+<img width="1000" height="590" alt="image" src="https://github.com/user-attachments/assets/5504602e-1d0a-4318-9fa1-3ab0eb8bdd32" />
 
 ## 核心能力
 
-- **Q留意雷达**：汇总不同会话中的重要未读信息，帮助用户决定先看什么。
-- **群聊重点时间线**：以优先级点位和 Summary Block 定位群聊关键片段。
-- **聊天记录问答**：基于当前会话证据回答问题；证据不足时保持静默。
-- **特别留意**：按照用户关注的人、主题与时效条件筛选提醒。
-- **个性化反馈**：根据用户对摘要的反馈调整后续内容优先级。
-- **动态与隐私设置**：探索主动建议、权限说明和可控的个性化边界。
+- **Q留意简报主页**：按会话捞重点。在 QQ 主页点击轻量入口后进入“Q留意 · 简报”。顶部展示欢迎回来卡片，例如“离开 6 小时、433+ 条未读、若干值得先看的会话”；并以“提到你、新话题、约局/活动”三类统计组织用户注意力。每个群卡片显示未读数量、重点类型和当前主题，例如比赛提交、岗位汇总、黄山出行、深夜开黑，帮助用户一眼判断优先级。
+- **群级留意卡片时间线**：把自然讨论拆成可浏览单元。进入某个群后，Q留意按时间线展示留意卡片。每个留意卡片包含时间范围、标签、标题、摘要和原消息来源。标签包括提到我、新话题、活动安排、文件、行动、投票等。
+- **可追溯跳转**：从摘要回到原文。留意卡片不是黑箱结论。用户可以点击留意卡片跳转到原聊天位置，核对上下文；也可以在时间线上自由点击想要查看的留意卡片。
+- **群聊内联简报与半屏时间线栏**：进入真实群聊后，Q留意将留意卡片链接到对应聊天段落前，并在下拉半屏左侧生成时间线栏。用户可以沿时间线快速跳到关键讨论，而不是从 99+ 中硬翻。内联留意卡片仅显示在用户本人的阅读视图中，不向群聊发送消息，也不改变原始聊天记录。
+- **行动闭环**：稍后提醒、待办整理、提醒处理。用户可在留意卡片上点击“稍后提醒”，选择 10 分钟后、今晚 20:00、明天上午等提醒。提醒触发后可查看原消息、稍后再提醒或标记已处理，也可以一键整理待办。
+- **个性化反馈学习**：点赞点踩与特别留意。用户可对留意卡片点赞或点踩，并选择“以后多提醒这类”“这个群优先看”“这类文件/DDL 很重要”“这个群我不想看”“这类话题不重要”“AI 理解有误”等反馈。Q留意据此学习排序与提醒偏好。用户也可以在 Q留意的特别留意对话中加入自己的偏好。
+
+## 创新与差异化
+
+- **“总结器”升级为“社交雷达”**：普通群聊总结冗长，不懂用户真的想看什么；Q留意替用户留意关心的群和事情，在用户在回来的时候快速回到社交现场。
+- **按 QQ 社交信号重排，而非输出长摘要**：Q留意将未读拆成提到你、新话题、约局/活动、文件/DDL、投票等信号，再以群卡片和留意卡片呈现，更符合 QQ 多群并行的使用习惯。
+- **重点直接转行动**：约局、面试等信息可以直接变成稍后留意、待办整理或提醒处理。
+- **学习个人偏好，而非所有人同一套排序**：点赞点踩、群优先级、话题偏好、扫描频次和特别留意共同构成个性化反馈闭环。
+- **贯穿群聊、单聊和动态**：Q留意不仅帮用户回看群聊，也能理解单聊关系上下文，并把聊天里值得分享的日常变成动态表达，体现 QQ 原生社交场景优势。
+- **强调可控与低打扰**：用户可关闭Q留意、选择留意模式、限定会话范围、关闭个性化学习并清空学习记录和记忆，避免 AI 过度介入社交。
 
 ## 技术栈
 
@@ -75,9 +80,14 @@ npm run dev
         └── engine/      # 摘要、提醒、问答和偏好逻辑
 ```
 
+## 版本
+
+- **v2.0 正式版**：当前 `main` 分支与 GitHub Pages 部署版本。
+- **v1.0 Stable 旧版**：保留在 [`stable/1.0`](https://github.com/Celena-Xu/QQagent-Qliuyi/tree/stable/1.0) 分支和 `v1.0` 标签中。
+
 ## 作品材料
 
-仓库内包含适合 GitHub Pages 在线播放的 v1.0 历史演示视频，以及适合在线阅读的产品概览与参赛说明文档。原始 v1.0 高清视频通过 [v1.0 Release](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v1.0) 提供，答辩 PPT 通过 [v2.0 Release](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v2.0) 提供。
+仓库内包含适合 GitHub Pages 在线播放的Demo演示视频，以及适合在线阅读的产品说明文档，答辩 PPT 通过 [v2.0 Release](https://github.com/Celena-Xu/QQagent-Qliuyi/releases/tag/v2.0) 提供。
 
 参赛材料记录的是作品提交时的产品设想，其中涉及的模型、成本和隐私方案不构成对当前在线 Demo 或未来正式服务的承诺。
 
